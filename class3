@@ -1,0 +1,92 @@
+#include<stdio.h>
+
+int main()
+{
+
+    minNumber();
+
+}
+
+void logOP (){
+
+    int a;
+
+    printf("1st Value ");
+    scanf("%d", &a);
+
+    if(a>5 && a<10)
+    {
+        printf("Yes");
+    }
+    else{
+       printf("No");
+    }
+
+    return 0;
+
+}
+
+
+void minNumber () {
+
+    int a,b,c,container;
+
+    printf("1st Number ");
+    scanf("%d", &a);
+
+    printf("2nd Number ");
+    scanf("%d", &b);
+
+    printf("3rd Number ");
+    scanf("%d", &c);
+
+
+    if(a <= b && a <= c) {
+        printf("The small number is: %d\n", a);
+    } else if(b <= a && b <= c) {
+        printf("The small number is: %d\n", b);
+    } else {
+        printf("The small number is: %d\n", c);
+    }
+
+}
+
+
+
+void bignumber () {
+
+    int a,b,c,container;
+
+    printf("1st Number ");
+    scanf("%d", &a);
+
+    printf("2nd Number ");
+    scanf("%d", &b);
+
+    printf("3rd Number ");
+    scanf("%d", &c);
+
+
+    if(a >= b && a >= c) {
+        printf("The largest number is: %d\n", a);
+    } else if(b >= a && b >= c) {
+        printf("The largest number is: %d\n", b);
+    } else {
+        printf("The largest number is: %d\n", c);
+    }
+
+}
+
+void leapyear() {
+    int a;
+    printf("Year: ");
+    scanf("%d", &a);
+
+    if((a % 4 == 0 && a % 100 != 0) || a % 400 == 0) {
+        printf("Leap year");
+    }
+    else {
+        printf("Not Leap year");
+    }
+}
+
